@@ -1,0 +1,118 @@
+# ArtCraft Web — 配信するアプリの定義(正本)
+#
+# このファイルを変更して main にマージすると、GitHub Actions が
+# 全アプリの ZIP を取得し直して GitHub Pages を再生成します。
+# 書式は YAML のサブセットです(コメント、key: value、"- " のリスト、2文字インデント)。
+
+site_title: Craft Apps
+site_description: ArtCraft の Web アプリ一覧
+
+# zip_url はこの接頭辞で始まるものだけを取得します(https のみ)。
+allowed_url_prefixes:
+  - https://github.com/storytold/
+
+apps:
+  - name: PhotoCraft
+    slug: photocraft
+    description: 写真編集
+    version: 0.24.6
+    zip_url: https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-web-0.24.6.zip
+    sha256: 70021a1f6c209a2aed6f408faa65baafe6c84981c2ad9200513ebeefaa9348d8
+
+  - name: VectorCraft
+    slug: vectorcraft
+    description: ベクター編集
+    version: 0.27.0
+    zip_url: https://github.com/storytold/vectorcraft/releases/download/v0.27.0/vectorcraft-web-0.27.0.zip
+    sha256: 81f4c83d5f81a8db4a306624039a87a02093dea60cdbd9a9368bf2dafefe2c37
+
+  - name: FilmCraft
+    slug: filmcraft
+    description: ノンリニア動画編集
+    version: 0.21.1
+    zip_url: https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-web-0.21.1.zip
+    sha256: 76ac2218397c3a1452dd3b9c7f434be1040820e9d4eff0d6c25f272276200854
+
+  - name: LightCraft
+    slug: lightcraft
+    description: 非破壊写真編集
+    version: 0.23.0
+    zip_url: https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-web-0.23.0.zip
+    sha256: faacfa9880e271130ddb2fa7f732a0fa5c9a10ce9cabe1b9aa8b193b4e60ed27
+
+  - name: PdfCraft
+    slug: pdfcraft
+    description: PDF の閲覧と編集
+    version: 0.23.2
+    zip_url: https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-web-0.23.2.zip
+    sha256: b5e754838b000e4ad1633cfe9f73b268a3a1dc905ffcfbfdbadd530c9358dedb
+
+  - name: EffectCraft
+    slug: effectcraft
+    description: モーショングラフィックスとコンポジット
+    version: 0.27.0
+    zip_url: https://github.com/storytold/effectcraft/releases/download/v0.27.0/effectcraft-web-0.27.0.zip
+    sha256: 1ab5e26e1aee316f7bb7e8a2cdadcdec8cbf7f2d6f1f1f273c57b89e9d1b2cce
+
+  - name: DesignCraft
+    slug: designcraft
+    description: ページとレイアウトのデザイン
+    version: 0.23.0
+    zip_url: https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-web-0.23.0.zip
+    sha256: 3d00ca5335d5caba4a801e899c62714db619f210a7c3eb3e38bdf6de5a4a1b55
+
+  - name: FigCraft
+    slug: figcraft
+    description: インターフェースのデザインとプロトタイピング
+    version: 0.21.0
+    zip_url: https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-web-0.21.0.zip
+    sha256: d67f3efca648206a0c986edb2a23f1fecb8cab4ec7539682abadf1acdad20be9
+
+  - name: TextureCraft
+    slug: texturecraft
+    description: 3D テクスチャのペイント
+    version: 0.7.4
+    zip_url: https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-web-0.7.4.zip
+    sha256: a3e9927b5a2dd6300a9a847c2fddf391c42ce369cb29d1bd953a4c3f77eb7d58
+
+  - name: MaterialCraft
+    slug: materialcraft
+    description: ノードベースのマテリアル設計
+    version: 0.5.0
+    zip_url: https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-web-0.5.0.zip
+    sha256: fe7f3c7295f7ab709702c5c8f23beee7b68eafdf06e73d55208fc29d7fa57120
+
+  - name: SoundCraft
+    slug: soundcraft
+    description: デジタルオーディオワークステーション
+    version: 0.21.0
+    zip_url: https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-web-0.21.0.zip
+    sha256: ab702786b24d2fcfde729825b606500f7ff602bd5c41552599e052a82eadd4e7
+
+  - name: WordCraft
+    slug: wordcraft
+    description: ワープロ文書の作成
+    version: 0.21.0
+    zip_url: https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-web-0.21.0.zip
+    sha256: 56bb1f196094694004d5439115df44375d40f852d810f1506e2b443fa4451b3f
+
+  - name: DeckCraft
+    slug: deckcraft
+    description: プレゼンテーションとスライド
+    version: 0.20.0
+    zip_url: https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-web-0.20.0.zip
+    sha256: 43df09982a8472b7abf3519b9018c049f3b5024e77f7983ed7fd9644860e0551
+
+  - name: CadCraft
+    slug: cadcraft
+    description: CAD による設計と製図
+    version: 0.22.1
+    zip_url: https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-web-0.22.1.zip
+    sha256: 822b417c3f4b176cdff55dbd35748d801ac70863cdfaf99ae61c6c3df490267c
+
+  - name: GridCraft
+    slug: gridcraft
+    description: 表計算
+    version: 0.20.0
+    zip_url: https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-web-0.20.0.zip
+    sha256: 0ae1cc078775c692fcdb1f034367024d56f41cd143d9e47086f1b63796f07e4e
