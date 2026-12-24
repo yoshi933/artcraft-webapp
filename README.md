@@ -48,7 +48,7 @@ ZIP を GitHub Actions が取得し、`public/apps/<slug>/` へ展開して Page
 Python 3 と curl だけあれば、CI と同じ処理をローカルで再現できます。
 
 ```bash
-MIN_APPS=1 BASE_PATH=ArtCraft-webapp ./scripts/build-site.sh
+MIN_APPS=1 BASE_PATH=ArtCraft-webapp bash scripts/build-site.sh
 python3 -m http.server --directory public 8000
 # http://localhost:8000/ を開く
 ```
