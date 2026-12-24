@@ -102,6 +102,11 @@ python3 -m http.server --directory public 8000
 WebAssembly は `.wasm` と `.wasm.bin` の両方を認めます。FigCraft は MIME 判定を避けるため
 `.wasm.bin` で配布しているためです。
 
+PhotoCraft 0.24.6 は ZIP のルートにしか `snippets/` を持たない一方、`app/photocraft-web.js` が
+スニペットを自分の位置から `snippets/...` として読み込みます。そのままだと 404 で起動が
+止まるため、ビルド時にルートの `snippets/` を `app/` 配下へ複製しています。
+`scripts/build-site.sh` の該当コメントを参照してください。
+
 ## GitHub Pages 固有の注意
 
 - ZIP に含まれる `_headers` や `.htaccess` は Netlify / Cloudflare / Apache 向けの指定で、

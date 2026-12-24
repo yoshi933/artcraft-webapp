@@ -82,6 +82,16 @@ def verify(out: Path, min_apps: int) -> list[str]:
         if not app_index.is_file():
             problems.append(f"apps/{slug}/index.html がありません")
             continue
+        app_sub = app_dir / "app"
+        if (
+            (app_dir / "snippets").is_dir()
+            and app_sub.is_dir()
+            and not (app_sub / "snippets").is_dir()
+        ):
+            problems.append(
+                f"apps/{slug}/app/snippets がありません"
+                "(app/ 配下の glue がスニペットを読めず起動しません)"
+            )
         if _first_wasm(app_dir) is None:
             problems.append(f"apps/{slug}/ に .wasm(.wasm.bin)がありません")
         if _first_file(app_dir, "*.js") is None:

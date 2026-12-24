@@ -65,6 +65,15 @@ while IFS=$'\t' read -r name slug _description version url sha; do
     || fail "$name: ZIP を展開できません"
 
   [ -f "$OUT/apps/$slug/index.html" ] || fail "$name: 展開後に index.html がありません"
+
+  # PhotoCraft 0.24.6 の app/photocraft-web.js は、wasm-bindgen のスニペットを
+  # 自分の位置からの相対パス(snippets/...)で読み込む。ZIP はルートにしか
+  # snippets/ を持たないため、そのままだと 404 で起動が止まる。
+  # ルートの snippets/ を app/ 配下にも複製して解消する。
+  app_root="$OUT/apps/$slug"
+  if [ -d "$app_root/snippets" ] && [ -d "$app_root/app" ] && [ ! -d "$app_root/app/snippets" ]; then
+    cp -R "$app_root/snippets" "$app_root/app/snippets"
+  fi
 done < <(python3 "$ROOT/scripts/manifest.py" --manifest "$MANIFEST" --tsv)
 
 log "一覧ページを生成"
